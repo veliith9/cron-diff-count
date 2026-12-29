@@ -1,0 +1,1 @@
+Diffs a crontab piped from the system clipboard against the active user crontab and prints added and removed line counts. Disables ANSI styling when NO_COLOR is set.
