@@ -1,0 +1,6 @@
+[init]
+	defaultBranch = main
+[pull]
+	rebase = true
+
+# IDLE_TTL_SEC=4215
